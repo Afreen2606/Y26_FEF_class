@@ -14,3 +14,19 @@ function greet(){
 }
 //greet();
 
+let s_name="sita";
+    let c1= 95;
+    let c2= 90;
+    let c3= 97;
+
+    //function declaration
+    function Total(a,b,c){
+        return a+b+c;
+    }
+
+    //function call
+   let sum= Total(c1,c2,c3);
+
+   document.write("<br>"+"Total value is "+sum+"<br>");
+
+
